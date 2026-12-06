@@ -1,4 +1,4 @@
-# statgen-bayes-ld-benchmark
+# statgen-childhood-growth-mr
 
 **Research Roadmap — IMB Evans Group Summer Research Project: *Genetic Mechanisms of Childhood Growth and Their Causal Links to Cardiometabolic Disease***
 
@@ -6,7 +6,7 @@
 [![Program: UQ IMB Summer Research](https://img.shields.io/badge/Program-UQ%20IMB%20Summer%20Research-51247A.svg)](https://imb.uq.edu.au/2027-summer-research-program-projects)
 [![Status: Planning Only](https://img.shields.io/badge/Status-Roadmap%20%26%20Plan-blue.svg)](docs/experiment_design.md)
 
-> **Scope Note**: The research plan in this repository has been replaced with the 6-week full-time study roadmap for the **Institute for Molecular Bioscience (IMB), Evans Group** (The University of Queensland) summer research project supervised by **Dr. Geng Wang**. Per repository conventions, only the project planning documents (`README.md` and `docs/experiment_design.md`) have been updated; no new runnable code, analysis pipelines, or program scaffolding have been added, and pre-existing files remain untouched.
+> **Scope Note**: This repository currently holds the 6-week full-time research roadmap and experimental design plan (`README.md` and `docs/experiment_design.md`) for the **Institute for Molecular Bioscience (IMB), Evans Group** (The University of Queensland) summer research project supervised by **Dr. Geng Wang**. No runnable code, analysis pipelines, or implementation scaffolding have been added at this planning stage.
 
 ---
 
@@ -26,21 +26,14 @@ Aligned with the **IMB Evans Group (Centre for Population and Disease Genomics, 
 
 ## Repository Structure
 
-This repository retains its original directory conventions. Only the project planning documents (`README.md` and `docs/experiment_design.md`) have been updated to reflect the IMB Evans Group summer project roadmap; legacy files from the earlier unstarted benchmark scaffold remain untouched.
+This repository currently contains only the project roadmap and planning documents (plus the MIT license). Analysis code, scripts, and outputs will be added once the research phase begins.
 
 ```text
-statgen-bayes-ld-benchmark/
-├── README.md                          # [Updated] Project overview, 6-week roadmap summary, and references
-├── LICENSE                            # [Unchanged] MIT License
-├── docs/
-│   ├── experiment_design.md           # [Updated] Full 6-week research roadmap, stage plan, tooling, and risk matrix
-│   └── math_derivation.md             # [Legacy / Unchanged] Prior SBayesR derivation notes
-├── Makefile                           # [Legacy / Unchanged]
-├── src/                               # [Legacy / Unchanged]
-├── R/                                 # [Legacy / Unchanged]
-├── scripts/                           # [Legacy / Unchanged]
-├── tests/                             # [Legacy / Unchanged]
-└── results/                           # [Legacy / Unchanged] Reserved for future analysis tables and figures
+statgen-childhood-growth-mr/
+├── README.md                    # Project overview, 6-week roadmap summary, and references
+├── LICENSE                      # MIT License
+└── docs/
+    └── experiment_design.md     # Full 6-week research roadmap, phased plan, tooling, and risk matrix
 ```
 
 ---
